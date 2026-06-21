@@ -1,0 +1,91 @@
+# =============================================
+# ENVIRONMENT & CREDENTIALS (SENSITIVE)
+# =============================================
+.env
+.env.*
+*.env.local
+!.env.example
+
+# =============================================
+# PYTHON
+# =============================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg
+
+# =============================================
+# NODE
+# =============================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.npm
+*.tsbuildinfo
+
+# =============================================
+# CACHE & DATA (GENERATED/SENSITIVE)
+# =============================================
+cache/
+data/
+logs/
+backtest_*/
+sim_data/
+
+# =============================================
+# IDE & SYSTEM
+# =============================================
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.bak
+*~
+
+# =============================================
+# LOGS & DEBUG
+# =============================================
+*.log
+error_log.txt
+debug_log.txt
+debug_*.py
+
+# =============================================
+# TEST FILES
+# =============================================
+test_*.py
+reproduce_*.py
+
+# =============================================
+# GEMINI/AI ASSISTANT
+# =============================================
+.gemini/
+
+# =============================================
+# SENSITIVE CONFIG (if any custom secrets)
+# =============================================
+# config/secrets.json
+
+# =============================================
+# HISTORICAL DATA FILES
+# =============================================
+*.csv
+!requirements*.txt

@@ -1,0 +1,9 @@
+{
+    "trading_interpretations": {
+        "enabled": true,
+        "show_annotations": true,
+        "auto_generate_report": true,
+        "detection_interval": 3,
+        "report_format": "both"
+    }
+}

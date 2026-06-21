@@ -1,0 +1,42 @@
+{
+    "strategy_name": "Live Decision Model (Option Seller)",
+    "description": "Professional 3-timeframe analysis (3m/1m/15m) for Short Straddle/Strangle",
+    "enabled": true,
+    "data_sources": {
+        "allowed": [
+            "straddle_price",
+            "underlying_price"
+        ],
+        "ignored": [
+            "supertrend",
+            "rsi",
+            "moving_averages"
+        ]
+    },
+    "rules": {
+        "require_live_forming_candle": true,
+        "timeframes": {
+            "primary": "3min",
+            "confirmation": "1min",
+            "regime": "15min"
+        },
+        "thresholds": {
+            "iv_burst_points": 15.0,
+            "trend_percentage": 0.2,
+            "flat_percentage": 0.05
+        },
+        "interpretations": {
+            "ultra_bullish_sellers": "Underlying DOWN + Straddle DOWN",
+            "risky_trend": "Underlying DOWN + Straddle UP",
+            "iv_burst": "Straddle candle range > 15 pts",
+            "strong_trend_dead_iv": "Underlying TREND + Straddle FLAT",
+            "choppy": "Underlying FLAT + Straddle FLAT"
+        }
+    },
+    "execution": {
+        "max_positions": 1,
+        "default_quantity": 50,
+        "sl_percentage": 15,
+        "trailing_sl": true
+    }
+}

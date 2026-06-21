@@ -1,0 +1,10 @@
+pandas
+numpy
+pyotp
+playwright
+smartapi-python
+python-dotenv
+dash
+plotly
+dash-bootstrap-components
+psutil
